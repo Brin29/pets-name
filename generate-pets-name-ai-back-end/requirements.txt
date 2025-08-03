@@ -1,0 +1,16 @@
+Django==5.2.1
+asgiref==3.8.1
+django-cors-headers==4.7.0
+django-environ==0.12.0
+djangorestframework==3.16.0
+djangorestframework-simplejwt==5.5.0
+PyJWT==1.7.1
+sqlparse==0.5.3
+tzdata==2025.2
+requests==2.32.3
+google-auth==2.40.2
+mysqlclient==2.2.7
+redis==6.1.0
+celery==5.5.2
+requests==2.32.3
+google-auth==2.40.2

@@ -11,8 +11,6 @@ El proyecto emplea un stack tecnológico moderno para garantizar escalabilidad y
 *   **Frontend:** React con TypeScript y Tailwind CSS para una interfaz reactiva y estilizada.
 *   **Backend:** Django (Python) encargado de la lógica de negocio y la gestión de datos.
 *   **Automatización/IA:** n8n para la orquestación de flujos de trabajo y la integración con modelos de lenguaje (LLMs) para la generación de nombres.
-*   **Blockchain (Opcional/Seguridad):** Integración con Solana para la verificación de autenticidad de documentos y certificados de mascotas.
-
 ---
 
 ## 🛠️ Características Principales
